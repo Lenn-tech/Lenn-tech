@@ -33,7 +33,6 @@ My contributions focused on backend development and core application functionali
 **Frontend & Mobile**
 - Flutter
 - Next.js
-- HTML
 - CSS
 - Tailwind CSS
 
